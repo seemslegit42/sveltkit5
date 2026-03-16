@@ -19,7 +19,7 @@
 	},
 	"devDependencies": {
 		"@dicebear/collection": "^9.2.2",
-		"@dicebear/converter": "^9.2.2",
+		"@dicebear/converter": "^9.4.0",
 		"@dicebear/core": "^9.2.2",
 		"@internationalized/date": "^3.6.0",
 		"@playwright/test": "^1.49.1",
